@@ -10,9 +10,9 @@ An interactive Burning Ship fractal renderer written in C++17 using OpenGL and G
 
 ## Screenshots
 
-![Burning Ship Overview](images/overview.png)
+![Burning Ship Overview](abc.png)
 
-![Burning Ship Zoom](images/zoom.png)
+![Burning Ship Zoom](abcdd.png)
 
 ## Technologies
 
